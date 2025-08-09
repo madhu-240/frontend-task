@@ -1,0 +1,136 @@
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        margin: 0;
+        padding: 0;
+    }
+    .container1{
+        margin: 0px 100px;
+    }
+    h2 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .theme-card {
+      border: 2px solid transparent;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      background: #fff;
+    }
+    .theme-card img {
+      width: 100%;
+      height: auto;
+      border-bottom: 1px solid #ddd;
+    }
+    .theme-card:hover {
+      border-color: #0dcaf0;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    .selected {
+      border-color: #0dcaf0;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    }
+    .apply-btn {
+      background-color: #0dcaf0;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .apply-btn:disabled {
+      background-color: #ccc;
+    }
+    .next-btn {
+      background-color: #0dcaf0;
+      color: #fff;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 5px;
+    }
+
+
+    /* category.html */
+   
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        max-width: 1000px;
+        margin: 50px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .form-section {
+        width: 45%;
+        margin-right: 50px;
+    }
+    .form-section h2 {
+        margin-bottom: 20px;
+    }
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    .buttons {
+        margin-top: 20px;
+    }
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .back {
+        background-color: #ccc;
+        margin-right: 10px;
+    }
+    .next {
+        background-color: #007BFF;
+        color: white;
+    }
+    .diagram {
+        width: 48%;
+        background-color: #e8f5e9;
+        border-radius: 10px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .box {
+        padding: 15px 25px;
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+    .product-type {
+        background-color: #4a90e2;
+    }
+    .category, .sub-category {
+        background-color: #fbc02d;
+        color: black;
+    }
+    .product {
+        background-color: #9fa8da;
+    }
+    .arrow {
+        width: 2px;
+        height: 20px;
+        background-color: black;
+    }
+    

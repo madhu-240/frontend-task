@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Your First Product</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        display: flex;
+        max-width: 1200px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        height: 500px;
+    }
+    .form-section {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        padding-right: 40px;
+    }
+    .form-section h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    .form-section h3 {
+        margin-top: 20px;
+        font-size: 18px;
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 14px;
+    }
+    input[type="text"], textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    textarea {
+        height: 100px;
+        resize: none;
+    }
+    .image-upload {
+        border: 2px dashed #ccc;
+        padding: 20px;
+        text-align: center;
+        margin-top: 10px;
+        border-radius: 5px;
+        background: #f4f4f4;
+        font-size: 14px;
+    }
+    .sku-section {
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .sku-section input[type="checkbox"] {
+        margin-right: 10px;
+    }
+    .preview-section {
+        flex: 0.5;
+        background: #f4f4f4;
+        padding: 20px;
+        overflow-y: auto;
+    }
+    .buttons {
+        margin-top: 20px;
+        display: flex;
+        justify-content: end;
+        gap: 25px;
+    }
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .back {
+        background-color: #ccc;
+        margin-right: 10px;
+    }
+    .next {
+        background-color: #007BFF;
+        color: white;
+    }
+    .product-preview {
+        background: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        max-width: 300px;
+        margin: auto;
+    }
+    .product-preview img {
+        width: 100%;
+        display: block;
+    }
+    .product-details {
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-top: none;
+    }
+    .product-details h4 {
+        margin: 0 0 10px 0;
+        font-size: 16px;
+    }
+    .price {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    .firstPrice{
+        display: flex;
+        justify-content: space-between;
+    }
+    .textPrice{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-section">
+        <h2>Lets add your first product</h2>
+        <h3>Basic Details</h3>
+
+        <label>Product name</label>
+        <input type="text" placeholder="eg - anatomy book">
+
+        <label>Product Description</label>
+        <textarea placeholder="Enter product description here..."></textarea>
+
+        <label>Add Image(s)</label>
+        <div class="image-upload">
+            📷 Click or drag image here
+        </div>
+
+        <div class="sku-section">
+            <input type="checkbox" id="sku">
+            <label for="sku">This product has an SKU code</label>
+        </div>
+        <input type="text" placeholder="eg - PROD0001">
+
+        <hr>
+        <h3>Pricing Details</h3>
+        <input type="checkbox"> price inclusive of GST
+        <div class="firstPrice">
+            <div class="textPrice">
+                <label>Net price</label>
+                <input type="text" placeholder="eg - 80">
+            </div>
+
+           <div class="textPrice">
+             <label>List price</label>
+            <input type="text" placeholder="eg - 100">
+           </div>
+
+        </div>
+        <br>
+        <div class="firstPrice">
+            <div class="textPrice">
+                <label>Discount percentage></label>
+                <input type="text" placeholder="eg - 40">
+            </div>
+
+            <div class="textPrice">
+                <label>GST rate</label>
+                <input type="text" placeholder="eg - 20">
+            </div>
+        </div>
+        <br>
+
+        <div class="firstPrice">
+            <div class="textPrice">
+                <label>Shipping charges (if any)</label>
+                <input type="text" placeholder="eg - 40">
+            </div>
+
+            <div class="textPrice">
+                <label>Stock level</label>
+                <input type="text" placeholder="eg - 110">
+            </div>
+        </div>
+
+        <div class="buttons">
+            <a href="category.html"><button class="back"> < Back</button></a>
+            <a href="#"><button class="next">Next</button></a>
+        </div>
+    </div>
+
+    <div class="preview-section">
+        <div class="product-preview">
+            <img src="https://via.placeholder.com/300x200/ffa07a/ffffff?text=Product+Image" alt="Product Image">
+            <div class="product-details">
+                <h4>Product title</h4>
+                <p>Esse minim eiusmod amet et incididunt magna consectetur laborum. Ipsum et cillum do exercitation nostrud nostrud ex.</p>
+                <div class="price">RS-100 RS 90</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
